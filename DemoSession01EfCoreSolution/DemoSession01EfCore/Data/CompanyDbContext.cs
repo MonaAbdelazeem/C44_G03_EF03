@@ -82,6 +82,8 @@ namespace DemoSession01EfCore.Data
                 .HasKey(sc => new { sc.StudentId, sc.CourseId });
 
 
+            // From Demoooooooooooooooooooo
+
             modelBuilder.Entity<DepartmentsAndEmps>()
                         .HasNoKey()
                         .ToView("DepartmentsAndEmps");
@@ -94,7 +96,7 @@ namespace DemoSession01EfCore.Data
         public DbSet<Student> Students { get; set; }
         public DbSet<Course> Courses { get; set; }
         public DbSet<StudentCourse> StudentsCourses { get; set; }
-        public DbSet<DepartmentsAndEmps> DepartmentsAndEmps { get; set; }
+        public DbSet<DepartmentsAndEmps> DepartmentsAndEmps { get; set; }  // Demo
 
 
     }
