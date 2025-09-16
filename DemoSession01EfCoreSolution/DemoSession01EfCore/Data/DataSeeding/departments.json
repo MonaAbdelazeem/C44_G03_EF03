@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "Sales",
+    "MangerId": 1
+  },
+  {
+    "Name": "Media",
+    "MangerId": 2
+
+  },
+  {
+    "Name": "Markting",
+    "MangerId": 3
+
+  },
+  {
+    "Name": "HR",
+    "MangerId": 4
+
+  },
+  {
+    "Name": "PR",
+    "MangerId": 5
+
+  }
+]

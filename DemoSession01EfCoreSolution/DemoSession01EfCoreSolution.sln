@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoSession01EfCore", "DemoSession01EfCore\DemoSession01EfCore.csproj", "{FBBFAA8B-BEA2-43C3-9681-00D5E59899D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MappingInheritance", "MappingInheritance\MappingInheritance.csproj", "{B9EE54FE-8A40-4616-98F5-6F13047D6C00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBBFAA8B-BEA2-43C3-9681-00D5E59899D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBBFAA8B-BEA2-43C3-9681-00D5E59899D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBBFAA8B-BEA2-43C3-9681-00D5E59899D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBBFAA8B-BEA2-43C3-9681-00D5E59899D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9EE54FE-8A40-4616-98F5-6F13047D6C00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9EE54FE-8A40-4616-98F5-6F13047D6C00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9EE54FE-8A40-4616-98F5-6F13047D6C00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9EE54FE-8A40-4616-98F5-6F13047D6C00}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5419B7FC-8416-4D5F-B18D-0FFE51029AA4}
+	EndGlobalSection
+EndGlobal
